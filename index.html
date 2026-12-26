@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nebb-IA-Nudah</title>
+<meta name="claude:search" content="Presentation page for Nebb-IA-Nudah, a music plug-in with arpeggios, a pattern grid, drums, EQ and vocals, plus film-style ostinatos played by a recorded orchestra. Dark page with large screenshots, one colour for each part, and mock-ups of planned features.">
+<meta name="description" content="A music plug-in with arps, a pattern editor, drums, EQ and vocals in one window, and film-style ostinatos played by a recorded orchestra.">
+<meta property="og:title" content="Nebb-IA-Nudah"><meta property="og:description" content="Hold one chord. Hear a whole arrangement."><meta property="og:image" content="img/share.jpg">
+<style>
+@font-face{font-family:Jura;src:url(Jura-SemiBold.ttf);font-weight:600}@font-face{font-family:Jura;src:url(Jura-Bold.ttf);font-weight:700}
+:root{color-scheme:dark;--bg:#05080c;--rack:#1b2631;--ink:#f0f7fc;--dim:#b9c8d5;--cyan:#3fe0f2;--blue:#6f9dff;--gold:#f4c84a;--green:#5fdc86;--violet:#9c97ff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 17px/1.6 Jura,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,7vw,104px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(29px,3.8vw,42px)}h3{font-size:22px;line-height:1.25}
+p{margin:14px 0 0;color:var(--dim);max-width:62ch}img{display:block;width:100%;height:auto;border-radius:8px}a{color:var(--cyan)}a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;padding:18px max(5vw,16px)}header b{font-size:21px}header b i{font-style:normal;color:var(--cyan)}header nav{display:flex;gap:6px 22px;flex-wrap:wrap}header a{color:var(--dim);text-decoration:none;padding:10px 0}header a:hover{color:var(--ink)}
+.hero{padding:clamp(24px,4vw,56px) max(5vw,16px) clamp(40px,6vw,80px);background:linear-gradient(#05080c,#1d2a36)}.hero p{font-size:19px}.hero img{margin-top:clamp(26px,4vw,48px);box-shadow:0 30px 80px #000a}
+.now{color:var(--cyan)}
+</style>
+<header><b>Nebb-<i>IA</i>-Nudah</b><nav><a href="#parts">Five parts</a><a href="#ostinato">Orchestra</a><a href="#midi">Your sounds</a><a href="#next">What's next</a></nav></header>
+<section class="hero"><div class="in"><h1>Hold one chord. Hear a whole arrangement.</h1>
+<p>Nebb-IA-Nudah is a music plug-in that brings arpeggios, a pattern editor, drums, an EQ and sung vocals into one window, with film-style ostinatos played by a recorded orchestra.</p>
+<p class="now">In development, version 3.1. Not on sale yet.</p>
+<a href="img/arps.webp"><img src="img/arps.webp" width="1600" height="1000" alt="The Arps screen: genres on the left, a list of arpeggios, the pattern, and the sound and effect controls below"></a></div></section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,84px)}.row:nth-of-type(even){grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.row:nth-of-type(even)>div{order:2}.row h3{font-size:clamp(25px,2.8vw,32px);color:var(--c)}.row ul{padding:0;margin:16px 0 0;list-style:none;color:var(--dim)}.row li{padding:7px 0 7px 22px;position:relative}.row li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:5px;border-radius:2px;background:var(--c)}
+@media(max-width:820px){.row,.row:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.row:nth-of-type(even)>div{order:0}}
+</style>
+<section class="band" id="parts"><div class="in"><h2>Five parts, one window</h2><p>Every part can be muted or played alone, and they all follow the same chord and tempo. A Techno or Cinematic switch puts the right styles first everywhere.</p>
+<div class="row" style="--c:var(--cyan)"><div><h3>Arps</h3><ul><li>727 arpeggios in 13 genres</li><li>Ten effects with 202 presets</li><li>One finger can play the full chord</li></ul></div><a href="img/effects.webp"><img loading="lazy" src="img/effects.webp" width="1600" height="1116" alt="The filter panel open, with presets, a large curve and the keyboard with four macros"></a></div>
+<div class="row" style="--c:var(--cyan)"><div><h3>Grid</h3><ul><li>Draw, paint and drag notes</li><li>Import a MIDI file and turn it into an arpeggio</li><li>Export a pattern as MIDI</li></ul></div><a href="img/grid.webp"><img loading="lazy" src="img/grid.webp" width="1600" height="1000" alt="The Grid screen with notes on a piano roll and their velocities"></a></div>
+<div class="row" style="--c:var(--green)"><div><h3>Drums</h3><ul><li>A library of loops, with every step editable</li><li>Your own sample on any drum</li><li>A bass line that follows your chord</li></ul></div><a href="img/drums.webp"><img loading="lazy" src="img/drums.webp" width="1600" height="1000" alt="The Drums screen: eleven drums and a bass line in a step grid, with the waveform of the kick"></a></div>
+<div class="row" style="--c:var(--gold)"><div><h3>EQ</h3><ul><li>Eight bands, moved with the mouse</li><li>Listen to one band alone while you shape it</li><li>Works on everything, or on one part only</li></ul></div><a href="img/eq.webp"><img loading="lazy" src="img/eq.webp" width="1600" height="1000" alt="The EQ screen with eight coloured bands over a live spectrum"></a></div>
+<div class="row" style="--c:var(--violet)"><div><h3>Vocals</h3><ul><li>Type English words straight onto the notes</li><li>Nine voices: three male, three female, three boys' choruses</li><li>An AI voice that runs on your own computer</li></ul></div><a href="img/vocals.webp"><img loading="lazy" src="img/vocals.webp" width="1600" height="1000" alt="The Vocals screen with one word on each note"></a></div>
+</div></section>
+
+<style>
+#ostinato{background:#1b2631}.nums{display:flex;flex-wrap:wrap;gap:18px clamp(28px,5vw,72px);margin:28px 0 34px;padding:0;list-style:none;color:var(--dim)}.nums b{display:block;font-size:44px;line-height:1.1;color:var(--gold)}
+.keys{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;padding:0;list-style:none}.keys li{display:flex;align-items:center;gap:10px}.keys i{width:26px;height:12px;border-radius:3px;background:var(--c)}
+</style>
+<section class="band" id="ostinato"><div class="in"><h2>Film-style ostinatos, played by an orchestra</h2><p>Pick a pattern, hold a chord and the sections join in, bar by bar or as you push the mod wheel. Every note, accent and swell can be redrawn.</p>
+<ul class="nums"><li><b>140</b>original patterns</li><li><b>9</b>families, from suspense to fast motors</li><li><b>11</b>playing styles for the strings</li></ul>
+<a href="img/ostinato.webp"><img loading="lazy" src="img/ostinato.webp" width="1600" height="1000" alt="The Ostinato page: pattern families, the notes, accents, dynamics, playing styles and the orchestra"></a>
+<ul class="keys"><li style="--c:var(--cyan)"><i></i>High strings</li><li style="--c:var(--blue)"><i></i>Low strings</li><li style="--c:var(--gold)"><i></i>Brass</li><li style="--c:var(--green)"><i></i>Drums</li><li style="--c:#c3ced8"><i></i>Effects</li></ul></div></section>
+
+<section class="band" id="midi"><div class="in"><h2>Or let your own instruments play it</h2><p>The MIDI FX version sends the arps and ostinatos to any instrument you own. Choose which part each track plays, then match the key switches, controllers and drum keys of your library.</p>
+<a href="img/mapping.webp"><img style="margin-top:34px" loading="lazy" src="img/mapping.webp" width="1600" height="1000" alt="The Mapping panel, with a key for each playing style, controllers and drum keys"></a></div></section>
+
+<style>
+#next{background:#0c1a20}.mocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px clamp(18px,3vw,40px);margin-top:36px}.mocks figure{margin:0}.mocks figure:first-child{grid-column:1/-1}.mocks figcaption{margin-top:14px;color:var(--dim)}.mocks figcaption b{display:block;color:var(--ink);font-size:20px}
+@media(max-width:720px){.mocks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="next"><div class="in"><h2>What's next</h2><p>These pictures are mock-ups of planned features. They aren't in the plug-in yet and may change.</p>
+<div class="mocks"><figure><a href="img/stems.webp"><img loading="lazy" src="img/stems.webp" width="1600" height="1000" alt="Mock-up of the Stems page with four coloured rows"></a><figcaption><b>Stems</b>Split a song into drums, bass, vocals and instruments, and send each to the part where it belongs.</figcaption></figure>
+<figure><a href="img/looks.webp"><img loading="lazy" src="img/looks.webp" width="1600" height="1000" alt="Mock-up of four colour templates"></a><figcaption><b>Looks</b>Ready-made colour templates to choose from.</figcaption></figure>
+<figure><a href="img/modules.webp"><img loading="lazy" src="img/modules.webp" width="1600" height="1000" alt="Mock-up of five separate applications joining into one"></a><figcaption><b>Modules</b>Each part as an application of its own, or all five together as Platinum.</figcaption></figure></div>
+<p style="margin-top:34px">Coming first: vocals with their own melody, notes from 1/32 to a full bar, and a faster render.</p></div></section>
+
+<style>
+footer{padding:44px max(5vw,16px);color:var(--dim)}footer p{font-size:15px;max-width:80ch}footer dl{display:flex;flex-wrap:wrap;gap:18px 56px;margin:0 0 20px}footer dt{color:var(--ink)}footer dd{margin:0}
+</style>
+<footer><div class="in"><dl><div><dt>Computer</dt><dd>Mac</dd></div><div><dt>Formats</dt><dd>Audio Unit, VST3, standalone app</dd></div><div><dt>Versions</dt><dd>Instrument and MIDI FX</dd></div></dl>
+<p>Orchestra recordings: Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell), public domain. AI voice: SoulX-Singer, with voices from the VocalSet collection (CC BY 4.0). VST is a trademark of Steinberg Media Technologies GmbH. Audio Unit and Mac are trademarks of Apple Inc.</p>
+<p>© 2026 Nebb-IA-Nudah. All rights reserved.</p></div></footer>
+</body></html>
